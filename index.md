@@ -10,6 +10,7 @@
       <img src="./img/Antleo-bulb-lit.jpeg" class="d-block w-100" alt="...">
     </div>
   </div>
+  
     <!-- Welcome Row -->
 
     <div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row" id="welcome">
