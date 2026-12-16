@@ -1,3 +1,6 @@
+---
+layout: main
+---
 
 <!-- Row Carousel -->
 <div class="row g-0 mt-0 mb-0">

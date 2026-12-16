@@ -1,7 +1,10 @@
+---
+layout: main
+---
 
 <!-- About Row -->
 
-    <main class="row g-0 px-4 py-4 mt-0 mb-0 gray-row" id="about">
+    <div class="row g-0 px-4 py-4 mt-0 mb-0 gray-row" id="about">
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">About Us</h1>
         <p class="lead">
@@ -11,5 +14,5 @@
           With inexhaustible passion, our writers and designers craft impactful creatives that amplify brand impact for our clients. The leitmotif of our artefacts is a masterful harmony of logic and creativity that arouses attention, interest, desire, and the drive to action, in the hearts and minds of even jaded audiences.
         </p>
       </div>
-    </main>
+    </div>
 
