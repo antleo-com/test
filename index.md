@@ -1,8 +1,5 @@
----
-layout: default
----
 
-  <!-- Row Carousel -->
+<!-- Row Carousel -->
 <div class="row g-0 px-4 py-4 mt-0 mb-0">
 <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="false">
   <div class="carousel-inner">
@@ -16,7 +13,7 @@ layout: default
  </div> 
     <!-- Welcome Row -->
 
-    <div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
+<div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Inspired Creativity</h1>
         <p class="lead">
