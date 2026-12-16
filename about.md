@@ -1,17 +1,14 @@
 
 <!-- Values Row -->
 
-    <main class="row g-0 px-4 py-4 mt-0 mb-0 orange-row" id="values">
+<div class="row g-0 px-4 py-4 mt-0 mb-0">
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end font-monospace">Our Values</h1>
-
       <dl class="row">
-      
         <dt class="col-sm-3 lead">quality</dt>
         <dd class="col-sm-9">
         <p class="lead font-monospace">we keep pushing the boundaries in our march towards perfection</p>
         </dd>
-      
         <dt class="col-sm-3 lead">serendipity</dt>
         <dd class="col-sm-9">
         <p class="lead">we seek serendipitous cross-disciplinary inspiration from the world around us</p>
@@ -41,6 +38,5 @@
         <p class="lead">we always operate with a win-win mindset</p>
         </dd>
       </dl>
-
       </div>
-    </main>
+    </div>
