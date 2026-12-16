@@ -1,42 +1,15 @@
 
-<!-- Values Row -->
+<!-- About Row -->
 
-<div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
+    <main class="row g-0 px-4 py-4 mt-0 mb-0 gray-row" id="about">
       <div class="col-lg-8 mx-auto">
-        <h1 class="text-end font-monospace">Our Values</h1>
-      <dl class="row">
-        <dt class="col-sm-3 lead">quality</dt>
-        <dd class="col-sm-9">
-        <p class="lead font-monospace">we keep pushing the boundaries in our march towards perfection</p>
-        </dd>
-        <dt class="col-sm-3 lead">serendipity</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we seek serendipitous cross-disciplinary inspiration from the world around us</p>
-        </dd>
-        <dt class="col-sm-3 lead">simplicity</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we believe that simplicity is the ultimate sophistication</p>
-        </dd>
-        <dt class="col-sm-3 lead">subtlety</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we have discovered that what is subtle is often quite more effective than what is loud</p>
-        </dd>
-        <dt class="col-sm-3 lead">balance</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we are creatively revitalized by the interplay between a balanced mind, spirit, and body</p>
-        </dd>
-        <dt class="col-sm-3 lead">learning</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we are constantly researching markets, industries, and consumer behaviour</p>
-        </dd>
-        <dt class="col-sm-3 lead">understanding</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we take the time to understand our clients unique needs, in-depth</p>
-        </dd>
-        <dt class="col-sm-3 lead">fairness</dt>
-        <dd class="col-sm-9">
-        <p class="lead">we always operate with a win-win mindset</p>
-        </dd>
-      </dl>
+        <h1 class="text-end">About Us</h1>
+        <p class="lead">
+          Antleo is a niche branding and content development studio, specializing in thought leadership, content strategy, and visual branding. Named after the greek word (ἀντλέω: antleō) which means 'to draw' (e.g. water from a well), we are constantly drawing deep from the wells of creativity. 
+        </p>
+        <p class="lead"> 
+          With inexhaustible passion, our writers and designers craft impactful creatives that amplify brand impact for our clients. The leitmotif of our artefacts is a masterful harmony of logic and creativity that arouses attention, interest, desire, and the drive to action, in the hearts and minds of even jaded audiences.
+        </p>
       </div>
-    </div>
+    </main>
+
