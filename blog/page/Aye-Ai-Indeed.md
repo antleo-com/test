@@ -1,5 +1,5 @@
 # Aye, Ai, Indeed!
-
+<hr>
 The quick brown fox jumped over the lazy dog. The dog, startled, woke up and then yawned. 
 
 The fox was not a threat to the piece he was writing. He had original ideas just waiting to explode from every corner of his sleepy mind. Only, he needed to put his paws to that blank piece of paper that was now staring back at him. Though the stare was blank and difficult to figure out, he espied a hint of mockery in there.  He stared back. He was going to win this battle. 
