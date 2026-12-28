@@ -1,7 +1,7 @@
 
 <!-- Services Row -->
 
-<div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
+<div class="orange-row">
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Our Services</h1>
       <dl class="row">
