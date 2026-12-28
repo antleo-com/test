@@ -7,7 +7,7 @@
       <dl class="row">
         <dt class="col-sm-3 lead">quality</dt>
         <dd class="col-sm-9">
-        <p class="lead font-monospace">we keep pushing the boundaries in our march towards perfection</p>
+        <p class="lead">we keep pushing the boundaries in our march towards perfection</p>
         </dd>
         <dt class="col-sm-3 lead">serendipity</dt>
         <dd class="col-sm-9">
