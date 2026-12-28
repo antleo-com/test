@@ -37,18 +37,25 @@
 
 /* For the hamburger menu to X on expand */
 
-.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
-  background-image: none;
-  display: grid;
-  place-items: center;
+#mainNav .navbar-toggler {
+  position: relative;
 }
 
-.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+#mainNav .navbar-toggler[aria-expanded="true"] .menu-icon {
+  visibility: hidden;
+}
+
+#mainNav .navbar-toggler[aria-expanded="true"]::after {
   content: "×";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #7a4b24;
   font-size: 2rem;
   line-height: 1;
-  color: currentColor;
 }
+
 
 /* Close: For the hamburger menu to X on expand */
 
