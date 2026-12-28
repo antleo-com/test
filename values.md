@@ -3,7 +3,7 @@
 
 <div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
       <div class="col-lg-8 mx-auto">
-        <h1 class="text-end font-monospace">Our Values</h1>
+        <h1 class="text-end">Our Values</h1>
       <dl class="row">
         <dt class="col-sm-3 lead">quality</dt>
         <dd class="col-sm-9">
