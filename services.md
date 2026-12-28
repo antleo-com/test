@@ -3,11 +3,11 @@
 
 <div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
       <div class="col-lg-8 mx-auto">
-        <h1 class="text-end font-monospace">Our Services</h1>
+        <h1 class="text-end">Our Services</h1>
       <dl class="row">
         <dt class="col-sm-3 lead">content</dt>
         <dd class="col-sm-9">
-        <p class="lead font-monospace">our core strength is crafting crisp, compelling content backed by in-depth research. Artifacts include thought leadership articles, case studies, whitepapers, and blog posts</p>
+        <p class="lead">our core strength is crafting crisp, compelling content backed by in-depth research. Artifacts include thought leadership articles, case studies, whitepapers, and blog posts</p>
         </dd>
         <dt class="col-sm-3 lead">creatives</dt>
         <dd class="col-sm-9">
