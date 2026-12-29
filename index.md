@@ -4,7 +4,7 @@ layout: main
 
 <!-- Row Carousel -->
 <div class="row g-0 mt-0 mb-0">
-<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="false">
+<div id="carouselExampleAutoplaying" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="false">
   <div class="carousel-inner">
     <div class="carousel-item active">
       <img src="./img/Antleo-bulb-unlit.jpeg" class="d-block w-100" alt="...">
