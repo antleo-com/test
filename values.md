@@ -1,3 +1,6 @@
+---
+layout: main-page
+---
 
 <!-- Values Row -->
 

@@ -1,3 +1,6 @@
+---
+layout: main-page
+---
 
 <!-- About Row -->
 <div class="row g-0 px-4 py-4 mt-0 mb-0 gray-row">
