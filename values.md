@@ -8,11 +8,11 @@ layout: main-page
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Our Values</h1>
       <dl class="row">
-        <dt class="col-sm-3 lead badge rounded-pill badge-color=#8a4b08">quality</dt>
+        <dt class="col-sm-3 lead fw-bold">quality</dt>
         <dd class="col-sm-9">
         <p class="lead">we keep pushing the boundaries in our march towards perfection</p>
         </dd>
-        <dt class="col-sm-3 lead">serendipity</dt>
+        <dt class="col-sm-3 lead fw-bold">serendipity</dt>
         <dd class="col-sm-9">
         <p class="lead">we seek serendipitous cross-disciplinary inspiration from the world around us</p>
         </dd>
