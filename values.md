@@ -8,7 +8,7 @@ layout: main-page
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Our Values</h1>
       <dl class="row">
-        <dt class="col-sm-3 lead">quality</dt>
+        <dt class="col-sm-3 lead rounded-pill">quality</dt>
         <dd class="col-sm-9">
         <p class="lead">we keep pushing the boundaries in our march towards perfection</p>
         </dd>
