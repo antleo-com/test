@@ -2,7 +2,7 @@
 layout: main-page
 ---
 <div class="row g-0 px-4 py-4 mt-0 mb-0">
-<img src="./img/white-keyboard-letters.jpg" class="img-fluid" alt="white-keyboard-letters">
+<img src="./img/white-keyboard-letters.jpg" class="img-fluid mt-0 mb-0" alt="white-keyboard-letters">
 </div>
 <!-- Values Row -->
 
