@@ -11,22 +11,24 @@
     </a>
 
     <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="offcanvas"
-      data-bs-target="#mainNavigation"
-      aria-controls="mainNavigation"
-      aria-expanded="false"
-      aria-label="Open navigation"
-    >
-      <svg xmlns="http://www.w3.org/2000/svg"
-           width="30" height="30" viewBox="0 0 30 30"
-           fill="none" aria-hidden="true">
-        <path d="M4 7h22M4 15h22M4 23h22"
-              stroke="currentColor" stroke-width="2"
-              stroke-linecap="round"/>
-      </svg>
-    </button>
+  class="navbar-toggler d-inline-flex align-items-center gap-2"
+  type="button"
+  data-bs-toggle="offcanvas"
+  data-bs-target="#mainNavigation"
+  aria-controls="mainNavigation"
+  aria-label="Discover navigation"
+>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="30" height="30" viewBox="0 0 30 30"
+       fill="none" aria-hidden="true">
+    <path d="M4 7h22M4 15h22M4 23h22"
+          stroke="currentColor" stroke-width="2"
+          stroke-linecap="round"/>
+  </svg>
+  <span>Discover</span>
+</button>
+
+
 
     <div
       class="offcanvas offcanvas-end"
@@ -37,11 +39,15 @@
       <div class="offcanvas-header">
         <h5 class="offcanvas-title" id="mainNavigationLabel">Navigation</h5>
         <button
-          type="button"
-          class="btn-close"
-          data-bs-dismiss="offcanvas"
-          aria-label="Close navigation"
-        ></button>
+  type="button"
+  class="btn d-inline-flex align-items-center gap-2"
+  data-bs-dismiss="offcanvas"
+  aria-label="Close navigation"
+>
+  <span class="btn-close" aria-hidden="true"></span>
+  <span>Close</span>
+</button>
+
       </div>
 
       <div class="offcanvas-body">
