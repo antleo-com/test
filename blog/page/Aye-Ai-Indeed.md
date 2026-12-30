@@ -1,8 +1,5 @@
 # Aye, Ai, Indeed!
-<hr>
-\
-
-
+<hr><br>
     
 The quick brown fox jumped over the lazy dog. The dog, startled, woke up and then yawned. 
 
