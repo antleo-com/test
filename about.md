@@ -1,7 +1,9 @@
 ---
 layout: main-page
 ---
-
+<div class="row g-0 px-0 py-0 mt-0 mb-0">
+<img src="./img/fan-patterns.jpg" class="img-fluid d-block" alt="white-keyboard-letters">
+</div>
 <!-- About Row -->
 <div class="row g-0 px-4 py-4 mt-0 mb-0 white-row">
       <div class="col-lg-8 mx-auto">
