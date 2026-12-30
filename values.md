@@ -1,9 +1,9 @@
 ---
 layout: main-page
 ---
-<div class="row g-0 px-4 py-4 mt-0 mb-0">
-<img src="./img/white-keyboard-letters.jpg" class="img-fluid g-0 px-4 py-4 mt-0 mb-0" alt="white-keyboard-letters">
-</div>
+
+<img src="./img/white-keyboard-letters.jpg" class="img-fluid" alt="white-keyboard-letters">
+
 <!-- Values Row -->
 
 <div class="row g-0 px-4 py-4 mt-0 mb-0 gray-row">
