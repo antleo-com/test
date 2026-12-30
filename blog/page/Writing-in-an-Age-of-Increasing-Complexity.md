@@ -1,6 +1,9 @@
 
 # Writing in an Age of Increasing Complexity
 
+
+
+
 Back in the day, I aborted the hugely popular craze at the time of being a software engineer. I disliked endless learning and had seen that a career in coding would involve precisely that - a lifetime of learning the latest shiny new programming language or framework or tool or what else.
 
 So after hauling myself through seven years of the mistaken choice to study software engineering and its resulting consequences, I leveraged the degree and switched within the industry to being a technical writer. I thought all I would have to do now would be to learn how a software product functioned and then write instructions or documentation for it. That would be easier than learning programming languages, or so I thought. That was until I realized the pain of learning endless new documentation tools and their complexities, every time I switched organizations or teams.
