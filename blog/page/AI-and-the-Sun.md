@@ -1,6 +1,8 @@
 
 # The Sum and the Sun of AI
 
+
+    
   
   
 Recently, I asked AI how far the sun was and it told me it was 93 million miles away. The answer was cold and clinical, but it also gave me other information, more than I could handle, or even use. It told me that 93 million miles was one astronomical unit. There was then a paragraph which told me what an astronomical unit was, and then another, and then a 'more' button for even more knowledge in which to drown meself. But all I could think was, how far really is 93 million miles? If it were, say 98 million miles away would it make any difference?
