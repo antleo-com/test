@@ -1,12 +1,5 @@
 <style>  
 
-#mainNav .menu-icon {
-  fill: none;
-  stroke: #7a4b24; /* Change this to your desired color */
-  stroke-width: 4;
-  stroke-linecap: round;
-}
-
 #mainNav .navbar-toggler:focus {
   box-shadow: none;
   outline: none;
@@ -18,48 +11,14 @@
   background-color: #d3d3d3;
  }
 
-  .navbar-custom .navbar-brand,
-  .navbar-custom .nav-link {
-    color: #7a4b24;
-  }
 
-  .navbar-custom .nav-link:hover,
-  .navbar-custom .nav-link:focus {
-    color: #4f3017;
-  }
 
-  .navbar-custom .navbar-toggler {
-    border-color: #7a4b24;
-    stroke-width: 4;
-  }
-
-  .navbar-custom .navbar-toggler-icon {
-    filter: invert(35%) sepia(24%) saturate(1000%) hue-rotate(350deg);
-  }
-
-/* For the hamburger menu to X on expand */
-
-#mainNav .navbar-toggler {
-  position: relative;
+#mainNavigation .nav-link:hover,
+#mainNavigation .nav-link:focus-visible {
+  background-color: #e9ecef;
+  border-radius: 0.375rem;
 }
 
-#mainNav .navbar-toggler[aria-expanded="true"] .menu-icon {
-  visibility: hidden;
-}
-
-#mainNav .navbar-toggler[aria-expanded="true"]::after {
-  content: "×";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: #7a4b24;
-  font-size: 2rem;
-  line-height: 1;
-}
-
-
-/* Close: For the hamburger menu to X on expand */
 
   .orange-row {
     background-color: #e6c8a8;
