@@ -2,7 +2,7 @@
 layout: main-page
 ---
 <div class="row g-0 px-0 py-0 mt-0 mb-0">
-<img src="./img/greek-inscription.jpg" class="img-fluid d-block" alt="white-keyboard-letters">
+<img src="./img/telephone-keys.jpg" class="img-fluid d-block" alt="white-keyboard-letters">
 </div>
 <!-- Contact Row -->
 <div class="row g-0 px-4 py-4 mt-0 mb-0 white-row">
