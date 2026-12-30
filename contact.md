@@ -7,7 +7,7 @@ layout: main-page
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Contact Us</h1>
         <p class="lead">
-          We'd love to hear from you! Fill in the form below and click Send.
+          We'd love to hear from you! Fill in the form below and click Submit.
         </p>
      <div id="zf_div_xVMFuMq6jKdGjGWaRfzHZsHrcjCJT5ybJLgF1iYv3NQ">
 </div>
