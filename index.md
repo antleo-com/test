@@ -16,7 +16,7 @@ layout: main-page
  </div> 
     <!-- Welcome Row -->
 
-<div class="row g-0 px-4 py-4 mt-0 mb-0 orange-row">
+<div class="row g-0 px-4 py-4 mt-0 mb-0 white-row">
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Inspired Creativity</h1>
         <p class="lead">
