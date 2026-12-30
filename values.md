@@ -6,7 +6,7 @@ layout: main-page
 
 <!-- Values Row -->
 
-<div class="row g-0 px-4 py-4 mt-0 mb-0 gray-row">
+<div class="row g-0 px-4 py-4 mt-0 mb-0 white-row">
       <div class="col-lg-8 mx-auto">
         <h1 class="text-end">Our Values</h1>
       <dl class="row">
