@@ -17,7 +17,7 @@ layout: main-page
         <dd class="col-9">
         <p class="lead">we integrate design with carefully chosen words to create a memorable impact; our design expertise extends to print and online banners and advertisments, video and animation scripting and production, and branded gift items</p>
         </dd>
-        <dt class="col-3 lead">communications</dt>
+        <dt class="col-3 lead text-break">communications</dt>
         <dd class="col-9">
         <p class="lead">we enhance and manage the content and branding on your communications channels whether it be websites, microsites, social media handles, blogs, mailers, or newsletters</p>
         </dd>
