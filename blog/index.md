@@ -3,6 +3,7 @@ layout: home
 ---
 
 # Blogs Index
+<hr><br><br>
 
 #### [Writing in an Age of Increasing Complexity](./page/Writing-in-an-Age-of-Increasing-Complexity)
 When the creative itch never stops itching, despite the age of complexity - Published Sep 2026
