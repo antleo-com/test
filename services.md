@@ -17,7 +17,7 @@ layout: main-page
         <dd class="col-sm-8">
         <p class="text-break lead">we integrate design with carefully chosen words to create a memorable impact; our design expertise extends to print and online banners and advertisments, video and animation scripting and production, and branded gift items</p>
         </dd>
-        <dt class="col-sm-4 lead fw-bold">communications</dt>
+        <dt class="col-sm-4 text-break lead fw-bold">communications</dt>
         <dd class="col-sm-8">
         <p class="lead">we enhance and manage the content and branding on your communications channels whether it be websites, microsites, social media handles, blogs, mailers, or newsletters</p>
         </dd>
